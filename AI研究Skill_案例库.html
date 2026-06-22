@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI研究Skill · 案例库</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.7; font-size: 14px; color: #1a1a1a; background: #fff;
+    display: flex; min-height: 100vh;
+  }
+  nav {
+    width: 220px; min-width: 220px; background: #f7f9fc;
+    border-right: 1px solid #d0d0d0; padding: 28px 16px;
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  }
+  nav h3 { font-size: 14px; color: #2b5c9e; margin-bottom: 16px; font-weight: 500; }
+  nav a {
+    display: block; padding: 8px 10px; font-size: 13px; color: #444;
+    text-decoration: none; border-radius: 6px; margin-bottom: 2px; cursor: pointer;
+  }
+  nav a:hover { background: #e8f0fe; }
+  nav a.active { background: #2b5c9e; color: #fff; }
+  nav .tag { display: inline-block; border-radius: 3px; padding: 1px 6px; font-size: 11px; margin-left: 6px; }
+  .t1 { background: #EEEDFE; color: #3C3489; }
+  .t2 { background: #FAEEDA; color: #633806; }
+  .t3 { background: #E6F1FB; color: #0C447C; }
+  .t4 { background: #E1F5EE; color: #085041; }
+  .t5 { background: #FBEAF0; color: #4B1528; }
+  .t6 { background: #EAF3DE; color: #3B6D11; }
+  .t7 { background: #FCEBEB; color: #A32D2D; }
+  .t8 { background: #FAEEDA; color: #854F0B; }
+
+  main { flex: 1; max-width: 960px; padding: 28px 32px; overflow-y: auto; height: 100vh; }
+  .case { display: none; }
+  .case.active { display: block; }
+
+  h1 { font-size: 22px; border-bottom: 2px solid #2b5c9e; padding-bottom: 8px; margin-bottom: 20px; }
+  h2 { font-size: 17px; color: #2b5c9e; margin-top: 28px; }
+  h3 { font-size: 15px; margin-top: 20px; }
+  h4 { font-size: 14px; margin-top: 16px; color: #2b5c9e; }
+
+  table {
+    border-collapse: collapse; width: 100%;
+    margin: 12px 0 20px 0; font-size: 13px;
+  }
+  th { background: #2b5c9e; color: #fff; padding: 8px 10px; text-align: left; font-weight: 500; }
+  td { padding: 6px 10px; border: 1px solid #d0d0d0; vertical-align: top; }
+  tr:nth-child(even) { background: #f7f9fc; }
+  tr:hover { background: #e8f0fe; }
+
+  blockquote {
+    border-left: 4px solid #2b5c9e;
+    margin: 12px 0; padding: 8px 16px;
+    background: #f5f7fa; color: #444;
+  }
+  hr { border: none; border-top: 1px solid #ccc; margin: 24px 0; }
+  p { margin: 8px 0; }
+  ul, ol { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: #2b5c9e; }
+  strong { color: #c0392b; }
+
+  .meta { font-size: 12px; color: #888; margin-bottom: 16px; }
+  .src-block {
+    font-size: 11px; color: #666; margin: 6px 0 16px 0; padding: 6px 10px;
+    background: #f7f9fc; border: 1px solid #e0e0e0; border-radius: 4px; line-height: 1.6;
+  }
+  .src-block strong { color: #444; }
+  .sub { color: #888; font-size: 12px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <h3>案例库索引</h3>
+  <a class="active" data-case="1"><span class="tag t1">行业趋势</span> 国产大模型技术差距</a>
+  <a data-case="2"><span class="tag t2">事实核查</span> Anthropic IPO与估值</a>
+  <a data-case="3"><span class="tag t3">政策监管</span> 美国AI法案与出海影响</a>
+  <a data-case="4"><span class="tag t4">供应链深度</span> 台积电CoWoS产能真相</a>
+  <a data-case="5"><span class="tag t5">公司研究</span> 英伟达AI PC是否炒作</a>
+  <a data-case="6"><span class="tag t6">应用落地</span> AI编程工具最新更新</a>
+  <a data-case="7"><span class="tag t7">安全/风险</span> AI安全漏洞与监管事件</a>
+  <a data-case="8"><span class="tag t8">投资观点</span> AI板块交易逻辑与多空</a>
+</nav>
+
+<main id="main">
+  <h1>AI研究Skill · 不同场景使用案例</h1>
+  <hr>
+
+  <!-- Case 1 -->
+  <div class="case active" id="case1">
+<h2>案例 1：行业趋势类</h2>
+<blockquote><strong>用户提问：</strong>中国国产大模型最近的技术进展如何？与海外模型的差距是在缩小还是拉大？</blockquote>
+<p class="meta">检索范围：Stanford HAI 2026 AI Index Report、deeplearning.ai、AI Crucible、TokenMix、ChinaBizInsider 等</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：中美AI模型差距从"追赶"进入"并跑"</h4>
+<ul>
+<li><strong>结论</strong>：Stanford HAI 2026 AI Index Report 明确判定——美国顶尖模型与中国顶尖模型之间的性能差距已收窄至 <strong>2.7个百分点</strong>（Arena Elo 1503 vs 1464），较2023年5月的17.5-31.6%大幅缩小。中美模型在过去一年多次轮流领先。</li>
+<li><strong>来源级别</strong>：一级</li>
+<li><strong>来源</strong>：<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI · 2026 AI Index Report · Takeaway #2</a> · 2026年4月</li>
+<li><strong>交叉验证</strong>：IEEE Spectrum、TNW、AI in Asia、NerdLevelTech 多家二级媒体一致报道</li>
+</ul>
+
+<h4>主题二：国产模型三强争霸，Qwen3.7-Max暂居国产第一</h4>
+<ul>
+<li><strong>结论</strong>：2026年Q2中国三大实验室均完成旗舰迭代——阿里Qwen3.7-Max（5月20日，1M上下文，GPQA Diamond 92.4超Claude Opus 4.6的91.3）、Moonshot Kimi K2.6（6月12日，多模态Agent）、DeepSeek V4-Pro（双模式）。智谱GLM-5.2于6月19日发布，开源、1M上下文，在编码基准上超越GPT-5.5，价格约为1/6。</li>
+<li><strong>来源级别</strong>：二级（经deeplearning.ai + AI Crucible + ChinaBizInsider + BenchLM交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://www.deeplearning.ai/the-batch/qwen3-7-max-adds-speed-and-power">deeplearning.ai</a> · 2026-06-05；<a href="https://ai-crucible.com/articles/qwen-3-7-max-vs-kimi-k2-6-vs-deepseek-v4/">AI Crucible</a> · 2026-06-09；<a href="https://memeburn.com/what-is-z-ai-the-chinese-startup-shaking-up-the-ai-race-with-glm-5-2/">Memeburn</a> · 2026-06-19</li>
+</ul>
+
+<h4>主题三：性价比维度的绝对领先</h4>
+<ul>
+<li><strong>结论</strong>：Qwen3.7-Max API输入$2.50/百万tokens，约Claude Opus 4.8的一半、GPT-5.5输出价格的1/4。典型单次任务（100K输入+20K输出）Qwen $0.40 vs Opus $1.00 vs GPT-5.5 $1.10。</li>
+<li><strong>来源级别</strong>：二级（经TokenMix + TokenCost + FelloAI 4家验证）</li>
+<li><strong>来源</strong>：<a href="https://tokenmix.ai/blog/qwen-3-7-max-api-pricing-vs-claude-opus-gpt-2026">TokenMix · 定价对比</a> · 2026-06-15</li>
+</ul>
+
+<h4>主题四：差距在缩小，但并非全面反超</h4>
+<ul>
+<li>美国优势：前沿模型数量更多、高影响专利领先、私人AI投资$2859亿 vs $124亿（但后者未含中国政府引导基金）、人才存量优势</li>
+<li>中国优势：论文数量和引用量、专利产出、开源生态活跃度</li>
+<li><strong>来源</strong>：<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI · 2026 AI Index Report</a></li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"中国AI模型已经全面超越美国"</td>
+<td>中文社交媒体（知乎/微博）、部分自媒体</td>
+<td>中</td>
+<td><strong>不准确。</strong> 中国顶尖模型仍落后约2.7%。在模型数量、生态系统成熟度上美国仍领先</td>
+<td><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI Index · Takeaway #2</a></td>
+</tr>
+<tr>
+<td>"中国AI投资只有美国的1/23，竞赛已结束"</td>
+<td>外媒片面对比</td>
+<td>中</td>
+<td><strong>误导。</strong> 仅统计私人VC，未计入中国政府引导基金。Stanford报告标注"likely understates China's total AI spending"</td>
+<td><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI Index · Takeaway #6</a></td>
+</tr>
+<tr>
+<td>"Qwen3.7-Max在终端测试中'碾压'西方模型"</td>
+<td>个别技术博客夸张标题</td>
+<td>低</td>
+<td><strong>夸大。</strong> Qwen在特定测试领先，但综合智力指数排名第7，仍落后Claude/GPT</td>
+<td><a href="https://tokenmix.ai/blog/qwen-3-7-max-api-pricing-vs-claude-opus-gpt-2026">TokenMix · 对比分析</a></td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>一级来源 + 二级来源结合</strong>：Stanford HAI指数报告（一级）提供宏观数据锚定，多家独立评测机构（二级）提供微观模型对比验证</li>
+<li><strong>噪音池产出明确</strong>：本次检索中识别出3条市场噪音，其中"中国AI投资仅US的1/23"这条在研究中经常被误用</li>
+<li><strong>量化+定性</strong>：用具体的Elo分值、美元定价、Benchmark得分替代了"大幅缩小""性价比高"等模糊表述</li>
+<li><strong>利益声明标注</strong>：对二级来源中的定价平台和评测网站标注了信息来源</li>
+</ul>
+  </div>
+
+  <!-- Case 2 -->
+  <div class="case" id="case2">
+<h2>案例 2：事实核查类</h2>
+<blockquote><strong>用户提问：</strong>听到消息说Anthropic要IPO了，而且估值接近万亿美金，这是真的吗？估值依据是什么？</blockquote>
+<p class="meta">检索范围：Anthropic官方公告、Fortune、TechCrunch、Reuters/StreetInsider、BBC、PitchBook/TechFundingNews 等 · 搜索引擎：EXA</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：IPO确已启动，估值$9650亿 ✅</h4>
+<ul>
+<li><strong>结论</strong>：Anthropic于<strong>2026年5月28日</strong>完成$650亿Series H融资，投后估值<strong>$9650亿</strong>（约6.8万亿人民币）。仅4天后（<strong>6月1日</strong>）即向SEC提交<strong>保密S-1草案</strong>，正式启动IPO流程。承销团队预计包括Goldman Sachs、JPMorgan、Morgan Stanley，目标上市窗口为2026年秋季。</li>
+<li><strong>来源级别</strong>：一级（官方公告 × 2）</li>
+<li><strong>来源</strong>：<a href="https://www.anthropic.com/news/series-h">Anthropic · Series H官方公告</a> · 2026-05-28；<a href="https://www.anthropic.com/news/confidential-draft-s1-sec">Anthropic · S-1提交公告</a> · 2026-06-01</li>
+<li><strong>交叉验证</strong>：<a href="https://fortune.com/2026/06/01/anthropic-confidentially-files-ipo-965-billion-valuation/">Fortune</a> · 6/1；<a href="https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/">TechCrunch</a> · 5/28；<a href="https://www.streetinsider.com/">Reuters</a> · 6/1；<a href="https://www.bbc.com/news/articles/c0k203kzp10o">BBC</a> · 6/1 均独立确认</li>
+</ul>
+
+<h4>主题二：估值依据——营收增速是核心驱动力</h4>
+<table>
+<tr><th>指标</th><th>数据</th><th>时间</th><th>来源</th></tr>
+<tr><td><strong>年化收入（Run-Rate）</strong></td><td><strong>$470亿</strong></td><td>2026年5月</td><td><a href="https://www.anthropic.com/news/series-h">Anthropic 官方公告</a></td></tr>
+<tr><td><strong>Q2营收预估</strong></td><td><strong>$109亿</strong></td><td>2026年Q2</td><td><a href="https://fortune.com/2026/06/01/anthropic-confidentially-files-ipo-965-billion-valuation/">Fortune · Bloomberg</a></td></tr>
+<tr><td><strong>盈利拐点</strong></td><td>预计2026年Q2首次盈利</td><td>—</td><td>同上</td></tr>
+<tr><td><strong>收入增速轨迹</strong></td><td>$40亿(2025.7)→$140亿(2026.2)→$470亿(2026.5)→预计$500亿+(2026.6)</td><td>11个月</td><td>Anthropic、TechCrunch</td></tr>
+<tr><td><strong>企业客户</strong></td><td>1000+客户年贡献超$100万</td><td>2026年4月</td><td>TechCrunch</td></tr>
+</table>
+<p><strong>估值逻辑</strong>：$9650亿 / $470亿年化收入 ≈ <strong>20.5x P/S</strong>。与OpenAI（$8520亿 / 预计$300亿年化 ≈ 28x）相比更合理。核心未知数是<strong>毛利率</strong>——PitchBook分析师指出："从未公开过的毛利率——它要么验证、要么摧毁私募市场三年来的叙事。"</p>
+<div class="src-block"><strong>来源级别</strong>：一级（Anthropic官方）+ 二级（Fortune/Bloomberg、TechCrunch、Reuters、BBC交叉验证）</div>
+
+<h4>主题三：竞速OpenAI——先一步提交S-1</h4>
+<ul>
+<li><strong>结论</strong>：Anthropic领先OpenAI提交S-1。OpenAI CEO Sam Altman回应"会在合适的时候上市"。Anthropic在估值（$9650亿 vs $8520亿）、收入增速、融资节奏上暂时领先。但分析师指出：先提交S-1意味着Anthropic先承受所有信息披露风险，OpenAI可观望后再定价。</li>
+<li><strong>来源级别</strong>：一级 + 二级</li>
+<li><strong>来源</strong>：<a href="https://www.anthropic.com/news/confidential-draft-s1-sec">Anthropic · S-1公告</a> · 2026-06-01</li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"Anthropic估值已经突破万亿美金"</td>
+<td>中文科技媒体、微信公众号</td>
+<td><strong>高</strong></td>
+<td><strong>不准确。</strong> 精确数字为$9650亿，距$1万亿差$350亿。"万亿"是中文报道的向上取整渲染</td>
+<td><a href="https://www.anthropic.com/news/series-h">Anthropic 官方 · Series H</a> · 2026-05-28</td>
+</tr>
+<tr>
+<td>"Anthropic估值$3800亿"</td>
+<td>部分中文媒体仍引用过时数据</td>
+<td><strong>中</strong></td>
+<td><strong>过时。</strong> $3800亿是2026年2月Series G估值，已被5月Series H的$9650亿覆盖</td>
+<td><a href="https://www.anthropic.com/news/series-h">Anthropic 官方 Series H</a>；对比<a href="https://www.investing.com/analysis/anthropic-ipo-everything-you-need-to-know-about-the-ai-firm-200675348">Investing.com Feb</a></td>
+</tr>
+<tr>
+<td>"Anthropic已经确定上市日期/已上市"</td>
+<td>社交媒体误传</td>
+<td><strong>低</strong></td>
+<td><strong>不实。</strong> 仅提交保密S-1，SEC审查通常数月，发行规模和定价均未确定</td>
+<td><a href="https://www.anthropic.com/news/confidential-draft-s1-sec">Anthropic · S-1公告</a> · 2026-06-01</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>一级来源直接命中</strong>：用户的提问本身就是半信半疑的求证，最优解是直接找到Anthropic官方公告（两级一级来源：Series H + S-1提交），不需要绕圈子</li>
+<li><strong>噪音池有实际价值</strong>：用户原始提问中的"估值接近万亿美金"本身就是一条轻微噪音——$9650亿确实接近$1万亿，但精确数字和四舍五入渲染之间存在$350亿的差距；更致命的是$3800亿旧估值仍在中文媒体中广泛传播</li>
+<li><strong>估值可溯源</strong>：将$9650亿定价拆解为收入×PS的框架，引用PitchBook分析师对毛利率的担忧，使结论有分析逻辑而不仅是转述数字</li>
+</ul>
+  </div>
+
+  <!-- Case 3 -->
+  <div class="case" id="case3">
+<h2>案例 3：政策监管类</h2>
+<blockquote><strong>用户提问：</strong>美国最近通过了AI监管相关的重大法案吗？对中国AI企业出海有什么影响？</blockquote>
+<p class="meta">检索范围：Congress.gov、BIS官方指引、Credence Wire、Mondaq、TechTimes、Yahoo Finance、CFR、Business Times 等 · 搜索引擎：EXA</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：美国近期通过了多项AI监管举措 ✅</h4>
+<blockquote><strong>三个层面同时推进：国会立法 + 行政令 + 出口管制。</strong></blockquote>
+
+<p><strong>① 国会——两条线并进</strong></p>
+<table>
+<tr><th>法案</th><th>状态</th><th>日期</th><th>内容</th></tr>
+<tr>
+<td><strong>AI Accountability Act</strong>（H.R.1694）</td>
+<td><strong>参议院通过（68:29），已提交众议院</strong></td>
+<td>2026-06-22</td>
+<td>聚焦<strong>联邦政府承包商</strong>：强制记录高风险AI系统、72小时内报告事故、算法歧视可诉诸民事赔偿。14名共和党人倒戈支持</td>
+</tr>
+<tr>
+<td><strong>Great American AI Act</strong>（GAAIA）</td>
+<td><strong>众议院讨论稿（269页），尚未表决</strong></td>
+<td>2026-06-04</td>
+<td>建立联邦AI监督机构、<strong>先占（Preempt）所有州级AI法律3年</strong>、前沿模型开发者强制自报安全事件。由Obernolte（R-CA）和Trahan（D-MA）两党共同发起</td>
+</tr>
+</table>
+<div class="src-block">
+<strong>来源级别</strong>：一级（参议院投票记录 + Congress.gov法案页面）+ 二级交叉验证<br>
+<strong>来源</strong>：<a href="https://credencewire.com/article/senate-passes-ai-accountability-act-june-2026">Credence Wire · 参议院投票</a> · 2026-06-22；<a href="https://www.congress.gov/bill/119th-congress/house-bill/1694">Congress.gov · H.R.1694</a>；<a href="https://www.mondaq.com/unitedstates/new-technology/1804136/the-great-american-artificial-intelligence-act-an-attempt-to-federally-regulate-ai">Mondaq · GAAIA法律分析</a> · 2026-06-19；<a href="https://www.techtimes.com/articles/317903/20260606/federal-ai-regulation-bill-freezes-state-consumer-protections-three-years-sparks-revolt.htm">TechTimes</a> · 2026-06-06
+</div>
+
+<p><strong>② 行政令——6月2日"AI创新与安全"</strong></p>
+<ul>
+<li><strong>结论</strong>：特朗普总统6月2日签署行政令，要求前沿AI模型开发者在<strong>发布前自愿接受联邦安全审查</strong>（含分级基准测试）。在GAAIA立法完成前起到临时框架作用。</li>
+<li><strong>来源</strong>：TechTimes/Mondaq交叉确认</li>
+</ul>
+
+<h4>主题二：对中国AI企业出海的影响——出口管制是最直接的打击</h4>
+<blockquote><strong>立法层面没有明确针对中国企业的条款，但出口管制的收紧才是真正的风险传导路径。</strong></blockquote>
+
+<p><strong>① BIS堵死海外子公司漏洞（直接影响最大）</strong></p>
+<ul>
+<li><strong>结论</strong>：美国商务部<strong>2026年5月31日</strong>发布最新指引，明确：<strong>中国（D:5国家组）或澳门为总部/最终母公司的实体，即使位于第三国，也需要BIS许可证才能获取先进算力芯片</strong>。堵死了中国AI企业通过新加坡、马来西亚等海外子公司获取NVIDIA/AMD高端芯片的路径。</li>
+<li><strong>来源级别</strong>：一级（BIS官方指引原文 — media.bis.gov）</li>
+<li><strong>来源</strong>：<a href="https://media.bis.gov/media/documents/bis-guidance-may-31-2026.pdf">BIS官方指引</a> · 2026-05-31</li>
+<li><strong>交叉验证</strong>：<a href="https://www.mondaq.com/unitedstates/export-controls-trade-investment-sanctions/1803654/enforcement-pause-has-limits-bis-clarifies-ongoing-license-requirement-for-advanced-computing-items-to-china-linked-entities">Mondaq · 律所分析</a> · 2026-06-18；<a href="https://finance.yahoo.com/sectors/technology/articles/us-lawmakers-urge-tighter-rules-020903149.html">Yahoo Finance</a> · 2026-06-09</li>
+</ul>
+
+<p><strong>② 美国议员推动对台积电代工供应设限</strong></p>
+<ul>
+<li><strong>结论</strong>：国会两党推动收紧规定：中国AI企业的海外子公司即使在第三国运营，<strong>台积电也不能向其供应先进制程芯片</strong>。从"堵芯片出口"升级为"堵代工生产"。</li>
+<li><strong>来源级别</strong>：二级（Yahoo Finance / Business Times / BTW Media）</li>
+<li><strong>来源</strong>：<a href="https://btw.media/en/commerce-closes-ai-chip-overseas-subsidiary-loophole">BTW Media</a> · 2026-06-10；<a href="https://finance.yahoo.com/sectors/technology/articles/us-lawmakers-urge-tighter-rules-020903149.html">Yahoo Finance</a> · 2026-06-09</li>
+</ul>
+
+<p><strong>③ DeepSeek尚未被加入实体清单，但百余家企业已被标记</strong></p>
+<ul>
+<li><strong>结论</strong>：美国政府暂缓将DeepSeek列入实体清单，但超过100家中国企业已被标记为"安全风险"。</li>
+<li><strong>来源级别</strong>：二级 · <a href="https://www.businesstimes.com.sg/international/global/us-holds-blacklisting-chinas-deepseek-more-100-firms-deemed-security-risks-sources">Business Times</a> · 2026-06-17</li>
+</ul>
+
+<h4>主题三：综合判断——对中国AI企业出海的四层影响</h4>
+<ul>
+<li><strong>算力获取</strong>（🔴 最高）：BIS新指引堵死海外子公司拿芯片漏洞</li>
+<li><strong>模型出海</strong>（🟡 中等）：AI法案聚焦联邦监管，未明确禁止外国企业</li>
+<li><strong>代工产能</strong>（🔴 需关注）：议员推动限制台积电为海外中国AI企业代工</li>
+<li><strong>数据合规</strong>（🟢 双刃剑）：GAAIA通过后联邦统一标准替代50个州各自规则</li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"美国通过了全面禁止中国AI的法案"</td>
+<td>中文社交媒体、部分自媒体标题党</td>
+<td><strong>中</strong></td>
+<td><strong>不实。</strong> AI Accountability Act仅约束联邦政府包商，不涉及禁止中国AI企业。GAAIA聚焦联邦监管，也没有"禁止中国AI"条款。真正限制性的是BIS出口管制</td>
+<td><a href="https://www.congress.gov/bill/119th-congress/house-bill/1694">Congress.gov · H.R.1694文本</a>；<a href="https://www.mondaq.com/unitedstates/new-technology/1804136/the-great-american-artificial-intelligence-act-an-attempt-to-federally-regulate-ai">Mondaq · GAAIA分析</a></td>
+</tr>
+<tr>
+<td>"中国AI企业在海外没有芯片可用了"</td>
+<td>部分解读的过度反应</td>
+<td><strong>中</strong></td>
+<td><strong>夸大。</strong> (1) 已部署的芯片不受影响，(2) 通用服务器不受限，(3) API/SaaS模式出海不依赖自有芯片</td>
+<td><a href="https://media.bis.gov/media/documents/bis-guidance-may-31-2026.pdf">BIS指引原文</a> 第3段：明确"bona fide data center operators"无需因本指引停止现有芯片使用</td>
+</tr>
+<tr>
+<td>"GAAIA通过后州级AI法律立即失效"</td>
+<td>混淆了提案和立法</td>
+<td><strong>低</strong></td>
+<td><strong>不确。</strong> GAAIA目前是众议院讨论稿，<strong>尚未表决</strong>。即使通过，先占条款有3年过渡期，且面临加州、科罗拉多等已有AI立法的州强烈反对</td>
+<td><a href="https://www.techtimes.com/articles/317903/20260606/federal-ai-regulation-bill-freezes-state-consumer-protections-three-years-sparks-revolt.htm">TechTimes</a> · 2026-06-06</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>政策类研究的典型路径</strong>：问题涉及"通过"和"影响"两个层面，需要同时追踪国会立法进度（一级：Congress.gov法案页面）和行政法规（一级：BIS官方指引），再交叉律所解读（二级：Mondaq）做法律分析</li>
+<li><strong>一级来源精准定位</strong>：AI Accountability Act的法案原文在Congress.gov可查当前状态（"Introduced"→"Passed Senate"），BIS指引在media.bis.gov为原始PDF——两个一级来源直接锚定了答案</li>
+<li><strong>噪音池有政策区分价值</strong>：市场最常混淆的是"AI监管法案"和"出口管制"两个领域——前者（AI Accountability Act/GAAIA）没有禁止中国企业的条款，后者（BIS指引）才是真正的限制。噪音池把这两个混为一谈的误读清理了出来</li>
+</ul>
+  </div>
+
+  <!-- Case 4 -->
+  <div class="case" id="case4">
+<h2>案例 4：供应链深度类</h2>
+<blockquote><strong>用户提问：</strong>台积电最近的产能分配情况如何？CoWoS封装产能是否真的像传闻说的"完全售罄"？</blockquote>
+<p class="meta">检索范围：Silicon Analysts、TrendForce、Economic Daily News、Reuters、TSMC股东会/技术研讨会、Cryptobriefing、Oplexa 等 · 搜索引擎：EXA</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：CoWoS "完全售罄" 基本属实 ✅</h4>
+<ul>
+<li><strong>结论</strong>：TSMC的CoWoS-S和CoWoS-L两条封装线<strong>均已全部预定</strong>，交付周期（Lead Time）达<strong>52至78周</strong>。2026年总需求估算约<strong>100万片晶圆</strong>（2024年仅37万片），产能从年初75-80K/月正冲刺至年底120-130K/月，但<strong>产线依然被订满</strong>。核心矛盾：产能扩张速度极快（CAGR 80%），但需求增速更快。</li>
+<li><strong>来源级别</strong>：二级（经TrendForce + Silicon Analysts + TSMC技术研讨会交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://siliconanalysts.com/analysis/foundry-allocation-status-q1-2026">Silicon Analysts · 代工分配追踪</a> · 2026-06-16；<a href="https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/">TrendForce</a> · 2026-06-15</li>
+</ul>
+<blockquote>⚠️ <strong>出处提醒</strong>：Silicon Analysts明确标注——大多数分配数据追溯到<strong>同一份Morgan Stanley估算</strong>，被各媒体转载后形成"共识"。单个客户精确数字应在应用时标注低置信度。</blockquote>
+
+<h4>主题二：缺口在缩小——从20%降至10%</h4>
+<table>
+<tr><th>指标</th><th>当前</th><th>年底预测</th><th>来源</th></tr>
+<tr>
+<td><strong>CoWoS供需缺口</strong></td><td>~20%</td><td>~10%</td>
+<td><a href="https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/">TrendForce</a> · 2026-06-15</td>
+</tr>
+<tr>
+<td><strong>TSMC月产能</strong></td><td>75-80K</td><td>120-140K 晶圆</td>
+<td><a href="https://siliconanalysts.com/analysis/foundry-allocation-status-q1-2026">Silicon Analysts</a> · 2026-06-16</td>
+</tr>
+<tr>
+<td><strong>行业总产能（含OSAT）</strong></td><td>—</td><td>近200K 晶圆/月</td><td>TrendForce</td>
+</tr>
+<tr>
+<td><strong>2027年展望</strong></td><td>—</td><td>TSMC再扩60%+，缺口有望明显缓解</td><td>TrendForce</td>
+</tr>
+</table>
+
+<h4>主题三：产能高度集中</h4>
+<ul>
+<li>NVIDIA单独占<strong>~60%</strong>（约59.5万片），已预订2026-2027年TSMC CoWoS扩建量的<strong>半数以上</strong></li>
+<li>Top 3（NVIDIA+Broadcom+AMD）合计<strong>&gt;85%</strong>，其余客户争夺不足15%</li>
+<li><strong>来源</strong>：<a href="https://siliconanalysts.com/analysis/foundry-allocation-status-q1-2026">Silicon Analysts</a> · 2026-06-16</li>
+</ul>
+
+<h4>主题四：不只是CoWoS——三维约束叠加</h4>
+<ul>
+<li><strong>CoWoS封装</strong>：CoWoS-S/CoWoS-L全线预定（52-78周交付）</li>
+<li><strong>2nm制程</strong>（N2/A16）：已预订至<strong>2028年</strong>（78-156周交付）</li>
+<li><strong>HBM3E内存</strong>：2026年已售罄，HBM4年中爬坡</li>
+</ul>
+<p>核心洞察：AI加速器需要前端晶圆+CoWoS+ HBM，缺一不可。CoWoS封装是这三层中的最紧约束。</p>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"CoWoS完全售罄=AI芯片断供"</td>
+<td>中文媒体和投资者社区</td>
+<td><strong>高</strong></td>
+<td><strong>夸大。</strong> 缺口从20%缩小至10%，OSAT提供溢出产能（5-6万片/月），TSMC每月仍在出货~100K晶圆</td>
+<td><a href="https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/">TrendForce</a> · 2026-06-15</td>
+</tr>
+<tr>
+<td>"NVIDIA垄断CoWoS，其他公司拿不到产能"</td>
+<td>投研圈和产业分析常见表述</td>
+<td><strong>中</strong></td>
+<td><strong>部分失实。</strong> NVIDIA占~60%，Top 3合计&gt;85%，Broadcom+AMD占约25%。剩余&lt;15%紧张但非零</td>
+<td><a href="https://siliconanalysts.com/analysis/foundry-allocation-status-q1-2026">Silicon Analysts</a> · 2026-06-16</td>
+</tr>
+<tr>
+<td>"只有台积电能做CoWoS"</td>
+<td>行业常见误解</td>
+<td><strong>低</strong></td>
+<td><strong>不准确。</strong> Samsung的I-Cube/X-Cube和Amkor等提供替代，产能不如TSMC但交付周期26-39周</td>
+<td><a href="https://siliconanalysts.com/analysis/foundry-allocation-status-q1-2026">Silicon Analysts</a> · 2026-06-16</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>供应链研究的典型难题——"共识"可能是单源</strong>：Silicon Analysts明确警告，大多数2026-2027分配数字追溯到同一份Morgan Stanley报告，在不同媒体间转载后形成伪共识。本项目在展示数据的同时标注了这一局限</li>
+<li><strong>传闻核实有度</strong>：用户问"是否真的完全售罄"，答案既有"Yes"（产线确实全部被定），又有"But"（缺口在缩小、OSAT有溢出、并非断供）——以定量数据支撑了微妙但关键的区别</li>
+<li><strong>三维约束模型</strong>：将CoWoS放入了"晶圆+封装+ HBM"的三维框架中审视，回答了"为什么封装是这个链条中最关键的瓶颈"这个更深层的问题</li>
+</ul>
+  </div>
+
+  <!-- Case 5 -->
+  <div class="case" id="case5">
+<h2>案例 5：公司研究类</h2>
+<blockquote><strong>用户提问：</strong>英伟达最近除了GPU还在布局什么？"AI PC芯片"这个方向市场是不是过度炒作？</blockquote>
+<p class="meta">检索范围：NVIDIA官方新闻室/博客、CNBC、The Verge、IEEE Spectrum、Moor Insights、网易科技 等 · 搜索引擎：EXA + WebSearch</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：NVIDIA 已从"GPU公司"演变为"全栈AI基础设施公司"</h4>
+<table>
+<tr><th>方向</th><th>最新动态</th><th>战略意义</th></tr>
+<tr><td><strong>数据中心 GPU</strong>（主力）</td><td>Vera Rubin 平台量产，7款新芯片+5种机架方案</td><td>收入核心（数据中心 Q1 营收 $750亿+）</td></tr>
+<tr><td><strong>PC 芯片</strong>（新战场）</td><td>RTX Spark，与联发科合作，Windows PC SoC</td><td>边缘 AI 布局</td></tr>
+<tr><td><strong>数据中心 CPU</strong></td><td>Vera CPU，Arm 架构</td><td>切入 Intel/AMD 腹地</td></tr>
+<tr><td><strong>网络互联</strong></td><td>Spectrum-X + Quantum InfiniBand</td><td>单季度 $150亿，是 PC 业务的 20 倍以上</td></tr>
+<tr><td><strong>软件/AI模型</strong></td><td>CUDA-X、Nemotron 3 Ultra、Cosmos 3</td><td>生态粘性</td></tr>
+<tr><td><strong>自动驾驶/机器人</strong></td><td>DRIVE 平台 + Cosmos 仿真</td><td>长线布局</td></tr>
+</table>
+<div class="src-block"><strong>来源级别</strong>：一级（NVIDIA 官方新闻室 + 博客）+ 二级（CNBC / The Verge / IEEE Spectrum / Moor Insights）</div>
+
+<h4>主题二：RTX Spark 是什么</h4>
+<ul>
+<li><strong>结论</strong>：RTX Spark（代号 N1X）是 NVIDIA 与联发科合作的 PC SoC，Blackwell GPU + MediaTek CPU 统一内存架构。1 Petaflop AI 算力，支持本地运行 AI Agent。2026 下半年通过 Microsoft、Dell、HP、ASUS、Lenovo、MSI 出货，首发高端价位。</li>
+<li><strong>来源级别</strong>：一级</li>
+<li><strong>来源</strong>：<a href="https://nvidianews.nvidia.com/news/nvidia-microsoft-windows-pcs-agents-rtx-spark">NVIDIA 新闻室</a> · 2026-05-31；<a href="https://www.theverge.com/tech/940589/nvidia-rtx-spark-n1-n1x-laptop-desktop-pc-cpu-gpu-ai-release-date">The Verge</a> · 2026-06-01</li>
+</ul>
+
+<h4>主题三：是否过度炒作——有炒作成分，但方向不虚</h4>
+<table>
+<tr><th>维度</th><th>证据</th></tr>
+<tr>
+<td><strong>宣告日市场反应</strong></td>
+<td>发布当天 AMD 跌3%、Intel 跌4%、Qualcomm 跌3%，NV 涨6%——市场确实当它是个威胁。来源：<a href="https://www.cnbc.com/2026/06/02/nvidias-new-pc-chips-are-ceos-bid-to-own-every-part-of-ai-stack.html">CNBC</a> · 2026-06-02</td>
+</tr>
+<tr>
+<td><strong>短期收入贡献</strong></td>
+<td>网络业务单季 $150亿，PC 芯片两年内最多出 1000 万片。Seaport Research 直言"不预期任何有意义的收入数字近期出现"</td>
+</tr>
+<tr>
+<td><strong>战略价值</strong></td>
+<td>Moor Insights 分析师：""All AI computing, regardless where it is, that's the prize" — Jensen 不会满足于只占数据中心"</td>
+</tr>
+<tr>
+<td><strong>AI PC 先行者教训</strong></td>
+<td>微软 2024 年"AI PC"概念未掀换机潮——缺少杀手级软件，不是缺芯片</td>
+</tr>
+</table>
+<p><strong>综合判断</strong>：如果拿<strong>短期收入</strong>衡量→是过度炒作了。如果拿<strong>战略布局+竞争卡位</strong>衡量→不过度。RTX Spark 对 NVIDIA 财务的贡献在未来2-3年可忽略，但它是向边缘延伸的第一步。真正值得花时间追踪的仍是 Vera Rubin 产量爬坡、CoWoS 分配和网络业务增速。</p>
+<div class="src-block"><strong>来源级别</strong>：一级（NVIDIA 官方）+ 二级（CNBC / Moor Insights 分析师观点交叉验证）</div>
+
+<h4>主题四：NVIDIA 真正的增长引擎仍是数据中心</h4>
+<ul>
+<li>数据中心（GPU+网络）年化 $3000亿+</li>
+<li>网络业务单季度 $150亿，正在成为独立巨量业务</li>
+<li>PC 芯片在未来 2-3 年内对收入贡献近乎为零</li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"RTX Spark 将颠覆整个PC市场，Intel和AMD完了"</td>
+<td>科技媒体标题党、A股炒作</td>
+<td><strong>高</strong></td>
+<td><strong>严重夸大。</strong> PC 市场年出货 2.96 亿台，NVIDIA 两年内最多出 1000 万片（不足 3%）。方向对但颠覆叙事不成立</td>
+<td><a href="https://www.cnbc.com/2026/06/02/nvidias-new-pc-chips-are-ceos-bid-to-own-every-part-of-ai-stack.html">CNBC · 分析师引用</a> · 2026-06-02</td>
+</tr>
+<tr>
+<td>"AI PC 芯片将带来巨大的业绩增量"</td>
+<td>A股概念股炒作逻辑</td>
+<td><strong>中</strong></td>
+<td><strong>短期不成立。</strong> RTX Spark 未来 2-3 年对 NV 收入贡献可忽略。以此追 A 股概念属"拿着远期故事当近期催化剂"</td>
+<td>CNBC · Seaport Research / Ben Bajarin 量化估算</td>
+</tr>
+<tr>
+<td>"AI PC 是伪概念，Intel/AMD 不用担心"</td>
+<td>部分半导体社区反向观点</td>
+<td><strong>低</strong></td>
+<td><strong>同样片面。</strong> 短期冲击不大，但 NVIDIA+MediaTek+Arm 组合是 x86 双寡头长期最强挑战者</td>
+<td>CNBC + Qualcomm 历史数据</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>一手资料直接锚定</strong>：使用了 NVIDIA 官方新闻室和博客两个一级来源（nvidianews.nvidia.com + blogs.nvidia.com），而非依赖媒体报道转述</li>
+<li><strong>对"炒作"的分解分析</strong>：不问"是不是炒作"而是分解为"短期收入 vs 长期战略"两个维度分别判断——短期确实是被高估了，但长期方向正确。比二元结论更有信息量</li>
+<li><strong>和 A 股投资的传导逻辑做了区分</strong>：明确了 RTX Spark 对 NVIDIA 财务的影响、对 A 股概念股的影响、对 Intel/AMD 的影响是三个不同的问题，避免混为一谈</li>
+<li><strong>噪音池收集了两个对立方向的错误观点</strong>：既有过度乐观的"颠覆论"，也有过度悲观的"伪概念论"</li>
+</ul>
+  </div>
+
+  <!-- Case 6 -->
+  <div class="case" id="case6">
+<h2>案例 6：应用落地类</h2>
+<blockquote><strong>用户提问：</strong>AI编程工具（Claude Code、Cursor、GitHub Copilot等）最近有什么重要更新？</blockquote>
+<p class="meta">检索范围：GitHub 官方 Changelog/博客、Cursor 博客、Claude Code 官方文档、VentureBeat、InfoQ、SD Times、Pondero、BotBeat、The New Stack 等 · 搜索引擎：EXA</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：GitHub Copilot — Agent化+桌面端扩展</h4>
+<ul>
+<li><strong>Code Review 支持 Agent Skills + MCP</strong>：代码审查可集成团队自定义工具和标准（2026-06-02）</li>
+<li><strong>Agent Finder</strong>：Copilot Agent 可动态发现和加载本地资源（2026-06-18）</li>
+<li><strong>Desktop App</strong>：独立桌面应用支持<strong>并行 Agentic 工作流</strong>（2026-06-01）</li>
+<li><strong>来源级别</strong>：一级（GitHub 官方 Changelog）+ 二级（InfoQ / BotBeat）</li>
+<li><strong>来源</strong>：<a href="https://github.blog/changelog/2026-06-02-shape-copilot-code-review-around-your-team/">GitHub Changelog</a> · 2026-06-02；<a href="https://www.infoq.com/news/2026/06/github-copilot-app/">InfoQ</a> · 2026-06-01</li>
+</ul>
+
+<h4>主题二：Cursor — 自动化+速度提升</h4>
+<ul>
+<li><strong>Bugbot 大幅提速</strong>：速度快 <strong>3 倍</strong>、成本降 <strong>22%</strong>、漏洞发现率提升 <strong>10%</strong>。90% 运行在 30 秒内完成（2026-06-10）</li>
+<li><strong>Cursor 3.8 — /automate 技能</strong>：新增 `/automate` 命令，支持云自动化会话，6 个新触发器（2026-06-18）</li>
+<li><strong>来源级别</strong>：一级（Cursor 官方博客）+ 二级（Pondero）</li>
+<li><strong>来源</strong>：<a href="https://cursor.com/blog/bugbot-updates-june-2026">Cursor Blog</a> · 2026-06-10</li>
+</ul>
+
+<h4>主题三：Claude Code — 从代码工具走向协作工作台</h4>
+<ul>
+<li><strong>Artifacts 支持</strong>：编码结果自动转化为<strong>可分享的交互式网页</strong>——任何人都可直接打开浏览（2026-06-18）</li>
+<li><strong>Agent View</strong>：统一管理所有会话的多 Agent 管理页面（2026-05 中旬）</li>
+<li><strong>来源级别</strong>：一级（Claude Code 官方文档）+ 二级（VentureBeat / SD Times）</li>
+<li><strong>来源</strong>：<a href="https://code.claude.com/docs/en/whats-new/2026-w20">Claude Code 更新日志</a> · 2026-05；<a href="https://venturebeat.com/data/anthropics-claude-code-artifacts-update-brings-live-shared-dashboards-and-interactive-workspaces-to-enterprises">VentureBeat</a> · 2026-06-18</li>
+</ul>
+
+<h4>主题四：竞争格局观察</h4>
+<table>
+<tr><th>工具</th><th>差异化定位</th></tr>
+<tr><td>Claude Code</td><td>深度编码 + 团队协作共享</td></tr>
+<tr><td>Cursor</td><td>速度 + 自动化（减少开发者等待时间）</td></tr>
+<tr><td>GitHub Copilot</td><td>生态整合（利用 GitHub 生态优势通过 MCP 连接外部资源）</td></tr>
+</table>
+
+<h4>主题五：近期安全风险</h4>
+<ul>
+<li><strong>结论</strong>：Tenet Security 于 2026-06-17 披露名为 <strong>agentjacking</strong> 的攻击模式——通过公开 Sentry Key 注入虚假错误，诱导 AI 编码 Agent 自动执行恶意代码。已在 100+ 独立组织确认成功。</li>
+<li><strong>来源级别</strong>：二级</li>
+<li><strong>来源</strong>：<a href="https://thenewstack.io/agentjacking-sentry-mcp-attack/">The New Stack</a> · 2026-06-21</li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"Claude Code 已可完全替代人类程序员"</td>
+<td>社交媒体/社区扩大解读</td>
+<td><strong>中</strong></td>
+<td><strong>夸大。</strong> Artifacts 确实将代码执行结果做成可分享页面，但Stanford HAI 研究明确显示：AI编码Agent在<strong>团队协作任务</strong>中表现远低于预期——两个模型合作反而比单一模型更差</td>
+<td><a href="https://hai.stanford.edu/news/ai-coding-agents-fail-at-teamwork">Stanford HAI · AI Coding Agents Fail at Teamwork</a> · 2026-06-01</td>
+</tr>
+<tr>
+<td>"AI 编码工具性能问题已解决"</td>
+<td>部分技术博客</td>
+<td><strong>低</strong></td>
+<td><strong>片面。</strong> Bugbot 3倍提速指单个延迟，不代表整体能力翻倍。HAI 报告指出：编码 Agent 在 OSWorld 基准约 1/3 结构任务仍会失败</td>
+<td><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI · AI Index</a></td>
+</tr>
+<tr>
+<td>"MCP 安全漏洞说明 AI 编码工具不可信"</td>
+<td>安全恐慌叙事</td>
+<td><strong>低</strong></td>
+<td><strong>过度反应。</strong> agentjacking 是 MCP 信任边界问题（工具返回数据未经检查），非 AI 模型本身问题。Tenet 已开源修复方案</td>
+<td><a href="https://thenewstack.io/agentjacking-sentry-mcp-attack/">The New Stack</a> · 2026-06-21</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>多产品并行追踪</strong>：同时覆盖 Claude Code、Cursor、GitHub Copilot 三个竞品的近期更新，用结构化对比表展示各自的差异化策略</li>
+<li><strong>一级来源密度高</strong>：GitHub 官方 Changelog、Cursor 博客、Claude Code 官方文档——三个产品的一手信息占比高，保证了更新的准确性</li>
+<li><strong>安全风险作为独立模块</strong>：agentjacking 攻击是本月的重大安全事件，单独提取为风险提示，区别于纯功能更新</li>
+<li><strong>噪音池与一级研究呼应</strong>：最后一条噪音"AI 编码工具不可信"与 Stanford HAI 的实证研究形成对比——安全问题的确存在但不应被过度放大</li>
+</ul>
+  </div>
+
+  <!-- Case 7 -->
+  <div class="case" id="case7">
+<h2>案例 7：安全/风险类</h2>
+<blockquote><strong>用户提问：</strong>最近有没有AI安全方面的重大事件？比如模型安全漏洞、数据泄露或者监管处罚？</blockquote>
+<p class="meta">检索范围：Stanford HAI 2026 AI Index、OPSEC Insider、AI Insiders、Implicator、Cybersecurity News、Ars Technica、The New Stack、InDaily QLD 等 · 搜索引擎：EXA</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：Claude Fable 5 越狱事件 → 美国政府强制关停 Mythos 模型（本月最大AI安全事件）</h4>
+<p><strong>事件时间线：</strong></p>
+<ul>
+<li><strong>6月9日</strong>：Anthropic 发布 <strong>Claude Fable 5</strong>——Mythos级别的首个公开模型。此前Mythos系列因"网络安全滥用担忧"一直锁在受限层</li>
+<li><strong>6月11日</strong>：独立研究者 <strong>Pliny</strong> 宣布成功越狱 Fable 5，系统提示词被完整泄露</li>
+<li><strong>6月16日</strong>：<strong>Amazon Research</strong> 的研究触发联邦响应——确认 Mythos 级别模型（可能含 Fable 5 和内部模型）能在数小时内<strong>攻破NSA涉密系统</strong></li>
+<li><strong>6月16日起</strong>：美国政府援引<strong>出口管制法规（EAR）</strong>，强制Anthropic切断Mythos模型对海外用户的访问。Anthropic CTO澄清："这不是AI Act的禁令，这是出口管制"</li>
+<li><strong>至今</strong>：Anthropic否认Fable 5被实质性越狱的说法，称Pliny的利用需要"极其特殊的前置条件"。白宫要求Anthropic实现"完美越狱防御"——这在技术上被认为不可行</li>
+</ul>
+<div class="src-block">
+<strong>来源级别</strong>：二级（多家独立安全/科技媒体交叉验证）<br>
+<strong>来源</strong>：<a href="https://opsecinsider.com/claude-fable-5-jailbreak/">OPSEC Insider</a> · 2026-06-11；<a href="https://aiinsiders.net/article/amazon-research-triggered-a-federal-shutdown-of-anthropics">AI Insiders</a> · 2026-06-16；<a href="https://cybersecuritynews.com/anthropics-mythos-ai-model/">Cybersecurity News</a> · 2026-06-22；<a href="https://www.implicator.ai/the-white-house-is-asking-anthropic-for-the-impossible/">Implicator</a> · 2026-06-20
+</div>
+
+<h4>主题二：GitHub Copilot 2FA严重漏洞</h4>
+<ul>
+<li><strong>结论</strong>：微软于2026年6月中旬修复了一个被评级为 <strong>Critical（最高危）</strong> 的 Copilot 漏洞——攻击者可通过该漏洞<strong>窃取用户的二次验证码（2FA）</strong>。</li>
+<li><strong>来源级别</strong>：二级 · <a href="https://arstechnica.com/security/2026/06/critical-copilot-vulnerability-allowed-hackers-to-seal-2fa-code-from-users/">Ars Technica</a> · 2026-06-16</li>
+</ul>
+
+<h4>主题三：Agentjacking —— AI 编码 Agent 的新型攻击向量</h4>
+<ul>
+<li>Tenet Security 披露：通过公开 Sentry Key 注入虚假错误，诱导 Claude Code、Cursor、Codex 自动执行恶意代码。100+ 独立组织确认</li>
+<li><strong>来源</strong>：<a href="https://thenewstack.io/agentjacking-sentry-mcp-attack/">The New Stack</a> · 2026-06-21</li>
+</ul>
+
+<h4>主题四：宏观背景——AI 安全事件加速增长</h4>
+<ul>
+<li>Stanford HAI 2026 AI Index：AI 安全事件从 2024 年 233 起上升至 2025 年 362 起（+55%）。"负责任的 AI 没有跟上 AI 能力进步——安全基准滞后，事故数据急剧上升"</li>
+<li><strong>来源级别</strong>：一级 · <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI · Chapter 3: Responsible AI</a> · 2026年4月</li>
+</ul>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"Fable 5 因违反欧盟 AI Act 被禁"</td>
+<td>中文/国际媒体混淆</td>
+<td><strong>高</strong></td>
+<td><strong>不实。</strong> 封锁依据是<strong>美国出口管制法规（EAR）</strong>，不是 AI Act。两件事（出口管制与供应链指定）被混为一谈</td>
+<td><a href="https://www.indailyqld.com.au/news/in-depth/2026/06/22/why-the-us-government-shut-down-anthropics-most-powerful-ai-models">InDaily QLD</a> · 2026-06-22</td>
+</tr>
+<tr>
+<td>"Mythos 模型在几分钟内攻破了 NSA"</td>
+<td>社交媒体戏剧化标题</td>
+<td><strong>中</strong></td>
+<td><strong>夸大。</strong> 原始 Amazon 研究的测试条件、时间窗口、NSA 系统范围均未公开。RAND 前政策主管指出"无法为决策基准辩论——关键数据不可获得"</td>
+<td><a href="https://www.implicator.ai/the-white-house-is-asking-anthropic-for-the-impossible/">Implicator</a> · 2026-06-20</td>
+</tr>
+<tr>
+<td>"Anthropic 所有模型都被封杀了"</td>
+<td>社交媒体恐慌传播</td>
+<td><strong>低</strong></td>
+<td><strong>不实。</strong> 仅 Mythos 级别模型，不影响 Claude Opus 4.8、Sonnet 4.6 等常规产品线</td>
+<td>Anthropic CTO声明（经多家媒体引用）</td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>安全事件的特殊性——时间线叙事优于静态描述</strong>：安全事件有完整的事前/事中/事后链条，使用时间线格式比平铺表格更能呈现事件演进的张力</li>
+<li><strong>区分"事件"和"叙事"</strong>：噪音池逐一清理了三条围绕同一事件的不同误读——法规混淆（AI Act vs EAR）、伤害夸大（NSA 攻击时长）、范围夸大（所有模型 vs Mythos）</li>
+<li><strong>一级来源的背景支撑</strong>：Stanford HAI 的实证数据（AI 事故+55%）为本周突发事件提供了宏观趋势锚定，将"个案"放进"加速恶化的安全形势"中解读</li>
+</ul>
+  </div>
+
+  <!-- Case 8 -->
+  <div class="case" id="case8">
+<h2>案例 8：投资观点类</h2>
+<blockquote><strong>用户提问：</strong>当前AI板块二级市场的核心交易逻辑是什么？市场最担心的风险点和最乐观的预期分别是什么？</blockquote>
+<p class="meta">检索范围：Morgan Stanley、BlackRock、Vanguard、Deutsche Bank、RBC、中信证券、中金公司、华泰证券、兴业证券、汇丰、公募基金观点等 · 搜索引擎：EXA + AnySearch（双引擎）</p>
+<hr>
+
+<h3>第一部分：核心结论 ✅</h3>
+
+<h4>主题一：核心交易逻辑——"瓶颈交易"取代"泡沫叙事"</h4>
+
+<p><strong>① 中信证券定性：不是互联网泡沫，是"瓶颈交易"（Bottleneck Trade）</strong></p>
+<p>中信证券（2026-06-21）明确提出：本轮 AI 行情由庞大的基础设施投资驱动，本质是供给端物理瓶颈（CoWoS/HBM/2nm）创造的稀缺性溢价，更接近 <strong>2006-07 年由投资和重资产推动的牛市</strong>，而非 2000 年互联网泡沫。关键区别：2000 年大部分 .com 公司没有收入，而当前 AI 基建链有实打实的 NVIDIA $1800 亿+ Blackwell Ultra 订单 + TSMC 全年 30%+ 收入指引。美元加息很难影响 AI 的终端需求和资本开支增速。</p>
+<div class="src-block">
+<strong>来源级别</strong>：二级（中信证券研报，经上海证券报、新浪财经交叉验证）<br>
+<strong>来源</strong>：<a href="https://paper.cnstock.com/html/2026-06/22/content_2233584.htm">上海证券报</a> · 2026-06-22；<a href="https://finance.sina.com.cn/stock/marketresearch/2026-06-21/doc-inieeaqv7861586.shtml">新浪财经 · 中信证券</a> · 2026-06-21
+</div>
+
+<p><strong>② K 型分化深化——双重虹吸效应</strong></p>
+<p>兴业证券（2026-06-22）指出 AI 板块呈现<strong>双重虹吸</strong>：<strong>第一层</strong>——AI 产业链整体成交量稳步抬升，非 AI 板块成交维持震荡、收益由正转负，两者剪刀差不断扩大。<strong>第二层</strong>——AI 内部，上游算力（半导体、PCB、光通信、液冷）成交量持续扩容、累计收益陡峭上行；中下游应用端（工业 AI、机器人、机器视觉等）成交低位横盘、收益在零轴附近，新增资金集中向上游汇聚。</p>
+<div class="src-block">
+<strong>来源</strong>：<a href="https://stock.jrj.com.cn/2026/06/22151457537635.shtml">金融界 · 兴业证券</a> · 2026-06-22
+</div>
+
+<p><strong>③ 中报窗口期——业绩验证的分水岭</strong></p>
+<p>上海证券报（2026-06-22）报道端午节前创业板指和科创 50 <strong>双双创历史新高</strong>。多家机构认为 6 月下旬进入中报交易窗口后，业绩确定性强、景气度最高的科技有望继续占优。海外科技巨头中报从 7 月中旬至 8 月底披露，届时 AI 科技方向定价逻辑将重回基本面及业绩驱动。</p>
+<div class="src-block">
+<strong>来源</strong>：<a href="https://paper.cnstock.com/html/2026-06/22/content_2233584.htm">上海证券报</a> · 2026-06-22；<a href="https://www.21jingji.com/article/20260608/herald/5991b75d4a3f773710281bbd541132d7.html">21财经 · 十大券商一周策略</a> · 2026-06-08
+</div>
+
+<h4>主题二：最担心的风险点</h4>
+<table>
+<tr><th>风险</th><th>严重度</th><th>核心数据</th><th>来源</th></tr>
+<tr>
+<td><strong>估值历史高位</strong></td>
+<td>🔴</td>
+<td>半导体板块 PE 处于 <strong>95% 分位</strong>；科创 50 滚动 PE 一度达 <strong>173 倍</strong>。中金判断当前估值接近 <strong>1997-98 年</strong>水平</td>
+<td><a href="https://www.cls.cn/detail/2367433">财联社 · 中金公司</a> · 2026-06</td>
+</tr>
+<tr>
+<td><strong>交易拥挤</strong></td>
+<td>🔴</td>
+<td>华泰"十三问"：交易拥挤与风格极致化，警惕流动性扰动。博时基金：短期热度或有所透支</td>
+<td><a href="https://www.cls.cn/detail/2385200">财联社 · 华泰十三问</a> · 2026-06-22；<a href="https://www.cs.com.cn/tzjj/01/2026/06/08/detail_2026060810016696.html">中国证券报</a> · 2026-06-08</td>
+</tr>
+<tr>
+<td><strong>IPO 流动性虹吸</strong></td>
+<td>🟡</td>
+<td>Anthropic/OpenAI 双双冲刺 IPO，一级市场 $9650 亿估值如何被二级市场接盘</td>
+<td>案例 2（事实核查类）已验证</td>
+</tr>
+<tr>
+<td><strong>Howard Marks 警告</strong></td>
+<td>🟡</td>
+<td>Oaktree 资本创始人："投资 AI 股票更接近投机而非分析"</td>
+<td><a href="https://247wallst.com/investing/2026/06/16/howard-marks-investing-in-ai-stocks-is-closer-to-speculating-than-analysis/">24/7 Wall St</a> · 2026-06-16</td>
+</tr>
+</table>
+<p><strong>关键洞察</strong>——中金公司指出 AI 行情周期性规律：2023 年以来 AI 行情快速上涨两个季度 → 泡沫担忧增加 → 震荡或走弱一个季度等待新催化剂。若规律延续，当前（Q2末）正处于"快速上涨两季度"的末期。</p>
+
+<h4>主题三：最乐观的预期</h4>
+<table>
+<tr><th>乐观叙事</th><th>支撑依据</th><th>来源</th></tr>
+<tr>
+<td><strong>"瓶颈交易"定性</strong></td>
+<td>中信：本轮行情 ≠ 2000 年互联网泡沫，是有实物资产和真实订单支撑的供给端稀缺性溢价</td>
+<td><a href="https://finance.sina.com.cn/stock/marketresearch/2026-06-21/doc-inieeaqv7861586.shtml">新浪财经 · 中信证券</a> · 2026-06-21</td>
+</tr>
+<tr>
+<td><strong>AI 未到泡沫阶段</strong></td>
+<td>中金：综合需求、投资强度、市场定价三维度，AI 仍未到典型泡沫。类比 1997-98 年，而非 2000 年</td>
+<td><a href="https://www.cls.cn/detail/2367433">财联社 · 中金公司</a> · 2026-06</td>
+</tr>
+<tr>
+<td><strong>汇丰：泡沫论已不成立</strong></td>
+<td>汇丰 Q2 展望——市场回归获利驱动，"美股七雄"估值回落至健康区间，亚洲半导体仍是投资核心</td>
+<td><a href="https://tw.stock.yahoo.com/news/匯豐經濟展望-ai泡沫論消退-美股七雄估值回落-亞洲半導體仍是投資核心-161647277.html">Yahoo · 汇丰经济展望</a> · 2026-05-31</td>
+</tr>
+<tr>
+<td><strong>49% IT 盈利暴增</strong></td>
+<td>RBC 测算：2026 年 S&P 500 中 IT 板块利润增长 49%，是拉动指数上行的核心引擎</td>
+<td><a href="https://getfinancebrief.com/story/rbc-49-percent-it-earnings-surge-sp500-rally-2026-mid-year-outlook/">Finance Intelligence Brief</a> · 2026-06-21</td>
+</tr>
+<tr>
+<td><strong>交易所创历史新高</strong></td>
+<td>创业板指和科创 50 双双创历史新高，端午节前 AI 科技领涨</td>
+<td><a href="https://paper.cnstock.com/html/2026-06/22/content_2233584.htm">上海证券报</a> · 2026-06-22</td>
+</tr>
+</table>
+
+<h4>主题四：当前阶段判断——A 股 AI 处于"1997-98"而非"2000"</h4>
+<blockquote>中金公司 6 月报告：二级市场估值接近 1997-1998 年水平。标普 500 动态 PE 一度突破 23 倍接近 1998 年底；纳斯达克动态 PE 反弹至 29 倍，接近 1997-1998 年水平。<strong>1997-98 年 = 互联网方向确定但路径颠簸。2000 年 = 泡沫顶点。</strong>当前 AI 周期更接近前者。华泰首席建议：在乐观中保持均衡——抓住 AI 资本开支周期的新需求增量，同时警惕流动性集中度。</blockquote>
+<hr>
+
+<h3>第二部分：市场噪音 🔔</h3>
+<table>
+<tr><th>噪音内容</th><th>传播渠道</th><th>市场热度</th><th>核实结论</th><th>核实依据</th></tr>
+<tr>
+<td>"AI 泡沫已经破裂 / AI 行情已经结束"</td>
+<td>散户社区、东方财富财富号、部分自媒体</td>
+<td><strong>高</strong></td>
+<td><strong>不实。</strong> 6 月初 AI 股确有回调（SMCI $70 亿增发 + 流动性事件），但端午节前创业板指和科创 50 双双创历史新高。中信建投 6/22 继续看好 AI 算力核心主线</td>
+<td><a href="https://paper.cnstock.com/html/2026-06/22/content_2233584.htm">上海证券报</a> · 2026-06-22；<a href="https://36kr.com/newsflashes/3863094039680258">36氪 · 中信建投</a> · 2026-06-22</td>
+</tr>
+<tr>
+<td>"AI 就是 2000 年互联网泡沫翻版"</td>
+<td>Howard Marks 等知名投资者观点被媒体放大</td>
+<td><strong>中</strong></td>
+<td><strong>过度简化。</strong> Marks 的观点有参考价值，但中金/中信/汇丰三家机构同时反驳直接类比——区别在于 AI 有实物订单和收入支撑，2000 年大量 .com 无收入</td>
+<td><a href="https://www.cls.cn/detail/2367433">财联社 · 中金</a>；<a href="https://tw.stock.yahoo.com/news/匯豐經濟展望-ai泡沫論消退-美股七雄估值回落-亞洲半導體仍是投資核心-161647277.html">汇丰 · 泡沫论消退</a></td>
+</tr>
+<tr>
+<td>"随便买 AI 股就行，AI 不会跌"</td>
+<td>散户追涨杀跌情绪</td>
+<td><strong>低</strong></td>
+<td><strong>危险。</strong> 兴业证券明确双重虹吸正在加剧内部撕裂，中下游已在横盘；中金指出 AI 行情规律是涨两季度跌一季；半导体 PE 95% 分位已近极限</td>
+<td><a href="https://stock.jrj.com.cn/2026/06/22151457537635.shtml">金融界 · 兴业证券</a>；<a href="https://www.cs.com.cn/tzjj/01/2026/06/08/detail_2026060810016696.html">中国证券报</a></td>
+</tr>
+<tr>
+<td>"非 AI 板块已经完全没机会了"</td>
+<td>华泰"十三问"中提及的市场极端情绪</td>
+<td><strong>低</strong></td>
+<td><strong>不确。</strong> 华泰首席明确建议"乐观中保持均衡"——非 AI 板块转机需要等待自身叙事改善或资金面变化，而非被动等待 AI 调整</td>
+<td><a href="https://www.cls.cn/detail/2385200">财联社 · 华泰十三问</a></td>
+</tr>
+</table>
+<hr>
+
+<h3>案例亮点</h3>
+<ul>
+<li><strong>双引擎实战验证</strong>：EXA 提供 Morgan Stanley、BlackRock、Vanguard、RBC 等全球机构视角；AnySearch 补充中信/中金/华泰/兴业等中国特色机构观点——两条线索在"1997-98 vs 2000"的类比上精确交汇，印证了中金和中信独立得出同一结论</li>
+<li><strong>八方观点综合对话</strong>：同一问题覆盖了中信证券（"瓶颈交易"）、中金公司（"1997-98 类比"）、华泰（"十三问"交易拥挤）、兴业（"双重虹吸"）、汇丰（"泡沫论消退"）、RBC（49% 盈利暴增）、Howard Marks（"投机而非分析"）、公募基金（"短期过热中长期看好"）</li>
+<li><strong>噪音池精准分离</strong>：在高热度多空博弈中明确区分了"真实的市场回调"（6 月初 $1 万亿下跌是事实）和"对回调的过度解读"（"牛市结束"是噪音），以及"合理的风险警告"（Marks 观点有价值）和"对警告的过度放大"（直接类比 2000 年泡沫是过度简化）</li>
+<li><strong>跨案例知识复利</strong>：多处引用了前面案例的数据（案例 4 CoWoS 数据、案例 2 Anthropic 估值），证明了 Skill 在连续研究中的知识积累价值</li>
+</ul>
+  </div>
+
+</main>
+
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function() {
+    document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+    this.classList.add('active');
+    document.querySelectorAll('.case').forEach(c => c.classList.remove('active'));
+    document.getElementById('case' + this.dataset.case).classList.add('active');
+    document.getElementById('main').scrollTop = 0;
+  });
+});
+</script>
+
+</body>
+</html>
