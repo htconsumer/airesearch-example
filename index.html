@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>AI研究Skill · 案例库</title>
+<title>投研搜索Skill · 案例库</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -86,47 +86,55 @@
 </nav>
 
 <main id="main">
-  <h1>AI研究Skill · 不同场景使用案例</h1>
+  <h1>投研搜索Skill · 不同场景使用案例</h1>
   <hr>
 
   <!-- Case 1 -->
   <div class="case active" id="case1">
 <h2>案例 1：行业趋势类</h2>
 <blockquote><strong>用户提问：</strong>中国国产大模型最近的技术进展如何？与海外模型的差距是在缩小还是拉大？</blockquote>
-<p class="meta">检索范围：Stanford HAI 2026 AI Index、SmartCR、AI Crucible、Presenc AI、BenchLM、虎嗅、36氪、日经中文网等<br>搜索引擎：EXA + AnySearch</p>
+<p class="meta">检索范围：Stanford HAI 2026 AI Index、CSIS、BCG、Goldman Sachs、CNBC、Straits Times、SmartCR、AI Crucible、302.AI、36氪等<br>搜索引擎：EXA + AnySearch</p>
 <hr>
 
 <h3>第一部分：核心结论 ✅</h3>
 
-<h4>主题一：差距从"追赶"进入"并跑"，收窄至 2.7%</h4>
+<h4>主题一：差距不再缩小——中美AI已进入"分化"阶段</h4>
 <ul>
-<li><strong>结论</strong>：Stanford HAI 2026 AI Index Report 判定——美国顶尖 vs 中国顶尖模型性能差距已收窄至 <strong>2.7%</strong>（Arena Elo 1503 vs 1464），较 2023 年 5 月的 17.5–31.6% 大幅缩小。截至 2026 年 5 月第二周，中国大模型在 OpenRouter 周调用量达 <strong>7.94 万亿 Token，超过美国（3.76 万亿）两倍</strong>。</li>
-<li><strong>来源级别</strong>：一级（Stanford HAI）+ 二级（荔枝新闻 / 36氪 / SmartCR 交叉验证）</li>
-<li><strong>来源</strong>：<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI · 2026 AI Index</a> · 2026-04；<a href="https://m.jstv.com/news/2026/5/18/1505825848034574336.html">荔枝新闻 · 国产大模型实测</a> · 2026-05-18</li>
-<li><strong>交叉验证</strong>：36氪 Stanford AI 报告解读；SmartCR Q2 差距报告</li>
+<li><strong>结论</strong>：Stanford HAI 2026 AI Index确认中美顶尖模型差距已收窄至<strong>2.7%</strong>（更新至2026年3月）。但7月最新数据显示：中国模型在<strong>OpenRouter Top 10中占据8席</strong>，周Token份额峰值达<strong>46%</strong>（一年前仅4.5%）。BCG《The Great Divide》报告认为差距不是单一数字，而是两个AI生态的战略分化——中国押注开源+低成本+实体经济渗透，美国押注闭源+前沿模型+基础设施领先。两者不再同一条赛道上"追赶"。</li>
+<li><strong>来源级别</strong>：一级（Stanford HAI）+ 二级（BCG / CSIS / CNBC 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance">Stanford HAI · 2026 AI Index</a> · 2026-04；<a href="https://www.bcg.com/publications/2026/us-and-china-ai-strategy-causing-global-ai-divide">BCG · The Great Divide</a> · 2026-06；<a href="https://www.csis.org/analysis/what-know-about-chinese-ai-models">CSIS · What to Know About Chinese AI Models</a> · 2026-07-02</li>
 </ul>
 
-<h4>主题二：从"单点突破"到"五家同发"——Qwen3.7-Max 登顶国产第一</h4>
+<h4>主题二：GLM-5.2改写格局——Code Arena全球第三，SWE-bench Pro超越GPT-5.5</h4>
 <ul>
-<li><strong>结论</strong>：2026 年 4 月，DeepSeek、Qwen、Kimi、GLM、小米 MiMo 在四周内集中发布旗舰模型，不再是 DeepSeek 孤军。6 月第二轮：Qwen3.7、DeepSeek V4.1、Hunyuan Large 3、GLM-6 同步上线。AI Crucible 6 月 9 日横评：<strong>Qwen3.7-Max 综合 9.5/10 夺冠</strong>，DeepSeek V4-Pro 以 1/9 成本拿到 7.6/10，Kimi K2.6 6.2/10。</li>
-<li><strong>来源级别</strong>：二级（经 SmartCR + AI Crucible + Presenc AI + 日经中文网交叉验证）</li>
-<li><strong>来源</strong>：<a href="https://smartcr.org/ai-technologies/china-sphere-capability-gap-q2-2026-update-five-labs-five-strategies-one-narrowi/">SmartCR · Q2 差距报告</a> · 2026-06-13；<a href="https://ai-crucible.com/articles/qwen-3-7-max-vs-kimi-k2-6-vs-deepseek-v4/">AI Crucible · 三强横评</a> · 2026-06-09；<a href="https://presenc.ai/research/june-2026-llm-release-roundup">Presenc AI · 6月发布汇总</a> · 2026-06-10</li>
+<li><strong>结论</strong>：智谱GLM-5.2（6月13日发布，MIT开源，744B/40B MoE）：SWE-bench Pro <strong>62.1%</strong>（超越GPT-5.5的58.6%），API成本仅1/6；KingBench综合第三，仅次于Fable 5和Opus 4.8。开发者实测评价："这是国产模型里离Opus最近的一个"。发布时机正值Anthropic Fable 5/Mythos 5被美国政府暂停72小时，形成强烈对比——中国开源模型成为全球开发者的"供应链安全"选项。</li>
+<li><strong>来源级别</strong>：二级（经302.AI / SecNews / Straits Times交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://302.ai/blog/302-ai-benchmark-lab-review-on-glm-5-2/">302.AI · GLM-5.2实测</a> · 2026-06-17；<a href="https://www.secnews.gr/en/720190/kinezika-ai-montela-2026-deepseek-qwen-glm/">SecNews · 8大中国AI模型横评</a> · 2026-07-08</li>
 </ul>
 
-<h4>主题三：三个结构性变化——成本碾压 + 华为昇腾闭环 + 开源中心东移</h4>
+<h4>主题三：从"5家"到"全生态"——LongCat 2.0、混元Hy3、自研芯片齐发</h4>
 <ul>
-<li><strong>成本</strong>：DeepSeek V4 Flash $0.18/百万 tokens vs Claude 3.5 Sonnet $15，便宜 <strong>80 倍</strong>。对于高频调用场景，这是决定性优势。</li>
-<li><strong>芯片</strong>：GLM-5.1（754B 参数）<strong>首次完全在华为昇腾芯片上训练成功</strong>，证明美国芯片出口管制的限制杠杆正在被消解。</li>
-<li><strong>开源</strong>：Meta Llama 4 跳票、Mistral 转向闭源——中国成为开源前沿模型的绝对主力。GLM-5.1 以 MIT 协议发布 754B 参数的完整权重，是全球最宽松许可的前沿模型。</li>
-<li><strong>来源级别</strong>：二级（经 SmartCR / youngju.dev / 虎嗅 / Presenc AI 交叉验证）</li>
-<li><strong>来源</strong>：<a href="https://smartcr.org/ai-technologies/china-sphere-capability-gap-q2-2026-update-five-labs-five-strategies-one-narrowi/">SmartCR · 昇腾训练 & 成本分析</a>；<a href="https://www.youngju.dev/blog/culture/2026-05-15-chinese-ai-labs-2026-deepseek-qwen-kimi-glm-yi-doubao-hunyuan-deep-dive.en">youngju.dev · 开源格局总结</a> · 2026-05-15；<a href="https://www.huxiu.com/article/4865177.html">虎嗅 · 中美真实差距</a></li>
+<li><strong>美团LongCat 2.0</strong>（7月7日开源）：1.6T参数MoE，业界首个在<strong>5万张国产算力卡</strong>上完成全流程训练，SWE-bench Pro 59.5超越GPT-5.5。</li>
+<li><strong>腾讯混元Hy3</strong>（7月6日上线）：Agent任务解决率90%，定价仅1元/百万tokens，Apache 2.0开源。</li>
+<li><strong>DeepSeek/智谱自研芯片</strong>（7月7-8日路透社爆料）：两家公司各自秘密开发定制推理芯片，拟摆脱对NVIDIA依赖。DeepSeek于6月完成$70亿融资。</li>
+<li><strong>高盛7月11日研报</strong>首次覆盖中国AI竞争格局：智谱（$1,100亿估值）和DeepSeek为文本模型龙头。</li>
+<li><strong>来源级别</strong>：二级（36氪 / 腾讯新闻 / Reuters / Goldman Sachs 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://www.36kr.com/p/3884214101324041">36氪 · LongCat 2.0开源</a> · 2026-07-07；<a href="https://www.36kr.com/p/3886800988680200">36氪 · DeepSeek/智谱造芯</a> · 2026-07-08</li>
 </ul>
 
-<h4>主题四：诚实看差距——6 分是真实距离，但在缩小</h4>
+<h4>主题四：结构性变化——开源生态东移 + Hugging Face下载量超越美国</h4>
 <ul>
-<li><strong>结论</strong>：BenchLM 2026 年 3 月排行榜：DeepSeek V4 Pro (Max) 87 分 vs Gemini 3.1 Pro 93 分，<strong>仍差 6 分</strong>。国产模型在单轮问答、中文场景、私有部署中极强，但顶级复杂推理和 tool-use 可靠性上仍落后。差距在<strong>缩小</strong>而不在拉大，2026 Q2 是差距缩得最快的一个季度。</li>
-<li><strong>来源级别</strong>：二级（经 BenchLM / Dev.to 开发者实测 / SmartCR 交叉验证）</li>
-<li><strong>来源</strong>：<a href="https://benchlm.ai/blog/posts/best-chinese-llm">BenchLM · 国产模型排行榜</a> · 2026-03-30；<a href="https://dev.to/swift-logic-io218/why-i-migrated-from-gpt-4o-to-deepseek-a-backend-engineers-notes-18md">Dev.to · 开发者实测</a> · 2026-06-21</li>
+<li><strong>开源下载</strong>：中国开源模型Hugging Face跟踪下载量<strong>1.15B</strong>（vs美国723M），Qwen超700M下载成全球最大开源系列。CSIS和USCC报告均指出中国开源策略正在重塑全球AI生态。</li>
+<li><strong>Fable 5事件催化剂</strong>：6月12日美国政府以出口管制为由要求Anthropic暂停Mythos级别模型。全球开发者意识到闭源模型可被政府指令随时移除，中国开源模型意外受益。</li>
+<li><strong>来源级别</strong>：二级（CSIS / Digg / 新浪财经·CNBC 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://finance.sina.cn/tech/2026-07-07/detail-inifyquw8354074.d.html">新浪财经 · CNBC：成本优势显著</a> · 2026-07-07</li>
+</ul>
+
+<h4>主题五：诚实看差距——整体6-9个月，但分布极不均衡</h4>
+<ul>
+<li><strong>结论</strong>：CSIS 7月2日分析：中国模型整体落后美国<strong>6-9个月</strong>。差距分布不均衡——在<strong>编程（coding）和Agent</strong>维度已接近持平或局部反超（GLM-5.2 SWE-bench超越GPT-5.5），但在<strong>通用推理、多模态、前沿复杂度</strong>上仍差距明显。观点总结：分化比"缩小或拉大"更准确——两个AI生态系统正走向不同的竞争维度。</li>
+<li><strong>来源级别</strong>：二级（CSIS / AI Crucible / USCC 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://ai-crucible.com/articles/qwen-3-7-max-vs-kimi-k2-6-vs-deepseek-v4/">AI Crucible · 三强横评</a> · 2026-06-09</li>
 </ul>
 <hr>
 
@@ -137,32 +145,39 @@
 <td>"中国大模型已全面超越美国"</td>
 <td>中文社交媒体（知乎/微博）+ 自媒体</td>
 <td>高</td>
-<td><strong>夸大。</strong> Stanford HAI 的 2.7% 是顶尖模型间的最小差距，整体生态仍落后 3-6 分。美国在模型数量、专利质量、投资规模上仍领先</td>
-<td><a href="https://benchlm.ai/blog/posts/best-chinese-llm">BenchLM</a>：最好国产仍差 6 分；<a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">Stanford HAI</a></td>
+<td><strong>夸大。</strong> Stanford HAI的2.7%是顶尖模型间的最小赛道差距。在通用推理、多模态和顶级复杂任务上仍有6-9个月差距。BCG和CSIS均强调"分化"而非"超越"</td>
+<td><a href="https://www.csis.org/analysis/what-know-about-chinese-ai-models">CSIS</a>：中国仍落后6-9个月</td>
 </tr>
 <tr>
-<td>"DeepSeek 是全球最强开源模型"</td>
+<td>"DeepSeek就是中国最强模型"</td>
 <td>开发者社区 / 自媒体</td>
 <td>高</td>
-<td><strong>不完整。</strong> DeepSeek V4 在推理和成本上领先，但 Qwen3.7-Max 在 Agent/编程上已反超。不存在唯一"最强"，需按场景选模型</td>
-<td><a href="https://ai-crucible.com/articles/qwen-3-7-max-vs-kimi-k2-6-vs-deepseek-v4/">AI Crucible</a>：Qwen 9.5 夺冠；<a href="https://ofox.ai/zh/blog/china-open-source-llm-flagship-showdown-2026/">ofox 横评</a></td>
+<td><strong>不完整。</strong> DeepSeek V4 Flash是成本最优（$0.14/百万tokens），但GLM-5.2在Coding维度已反超（KingBench #3），Qwen3.7-Max在Agent和综合推理上领先。需按场景选型</td>
+<td><a href="https://302.ai/blog/302-ai-benchmark-lab-review-on-glm-5-2/">302.AI</a>：GLM-5.2 KingBench #3</td>
 </tr>
 <tr>
-<td>"华为昇腾已解决国产芯片问题，不再依赖 NVIDIA"</td>
+<td>"华为昇腾已解决国产芯片问题"</td>
 <td>产业媒体 / 政策叙事</td>
 <td>中</td>
-<td><strong>过度乐观。</strong> 推理端进展确实快（GLM-5.1 完全昇腾训练），但训练效率和软件生态仍落后 CUDA，独立验证尚不完整</td>
-<td><a href="https://smartcr.org/ai-technologies/china-sphere-capability-gap-q2-2026-update-five-labs-five-strategies-one-narrowi/">SmartCR</a>：sovereign silicon 仍是进展非完成</td>
+<td><strong>过度乐观。</strong> 推理端进展确实快（LongCat 2.0 5万卡国产训练），但训练效率和软件生态仍落后CUDA。6月DeepSeek/智谱被曝自研推理芯片，说明头部企业认为现有国产芯片方案还不够</td>
+<td><a href="https://www.36kr.com/p/3886800988680200">36氪</a>：DeepSeek/智谱自研芯片</td>
+</tr>
+<tr>
+<td>"美国AI出口管制已成功遏制中国AI发展"</td>
+<td>西方主流媒体</td>
+<td>中</td>
+<td><strong>结果反转。</strong> 管制限制了算力获取，但间接催生了自研芯片+开源策略+成本优势。Fable 5被封72小时反成中国模型出海"免费广告"</td>
+<td><a href="https://www.straitstimes.com/world/chinese-ai-models-close-the-gap-with-anthropic-and-openai">Straits Times</a></td>
 </tr>
 </table>
 <hr>
 
 <h3>案例亮点</h3>
 <ul>
-<li><strong>一级来源 + 二级来源结合</strong>：Stanford HAI（一级）提供宏观数据锚定，SmartCR/AI Crucible/Presenc AI/BenchLM（二级）提供多维度交叉验证</li>
-<li><strong>噪音池产出明确</strong>：本次检索识别出 3 条市场噪音——"全面超越""最强开源""昇腾已解决"，均为高频叙事，已标注核实结论</li>
-<li><strong>量化+定性</strong>：用 Arena Elo 分值、API 定价（$0.18 vs $15）、BenchLM 得分（87 vs 93）替代"大幅缩小""性价比高"等模糊表述</li>
-<li><strong>利益声明标注</strong>：对二级来源中的评测平台（AI Crucible/BenchLM/SmartCR）均标注信息来源和原文链接</li>
+<li><strong>一级来源 + 二级来源结合</strong>：Stanford HAI（一级）锚定宏观，BCG/CSIS/高盛（二级）验证微观</li>
+<li><strong>噪音池产出4条</strong>：比原版新增第4条"管制成功遏制"——识别了市场上相反方向的不实叙事</li>
+<li><strong>核心叙事升级</strong>：从"缩小/拉大"的二元叙事 → "分化"——两个AI生态走向不同竞争维度</li>
+<li><strong>利益声明标注</strong>：高盛、BCG等报告含机构立场，明确标注为二级来源</li>
 </ul>
   </div>
 
@@ -175,12 +190,13 @@
 
 <h3>第一部分：核心结论 ✅</h3>
 
-<h4>主题一：IPO确已启动，估值$9650亿 ✅</h4>
+<h4>主题一：IPO确已启动，估值$9650亿，Fable 5已于7月1日解禁 ✅</h4>
 <ul>
-<li><strong>结论</strong>：Anthropic于<strong>2026年5月28日</strong>完成$650亿Series H融资，投后估值<strong>$9650亿</strong>（约6.8万亿人民币）。仅4天后（<strong>6月1日</strong>）即向SEC提交<strong>保密S-1草案</strong>，正式启动IPO流程。承销团队预计包括Goldman Sachs、JPMorgan、Morgan Stanley，目标上市窗口为<strong>2026年10月</strong>，纳斯达克。</li>
-<li><strong>来源级别</strong>：一级（Anthropic官方公告 × 2）</li>
-<li><strong>来源</strong>：<a href="https://www.anthropic.com/news/series-h">Anthropic · Series H官方公告</a> · 2026-05-28；<a href="https://www.anthropic.com/news/confidential-draft-s1-sec">Anthropic · S-1提交公告</a> · 2026-06-01</li>
-<li><strong>交叉验证</strong>：PitchBook / Recul AI / WSJ中文 / 36氪 / 新浪财经 均独立确认</li>
+<li><strong>结论</strong>：Anthropic于<strong>2026年5月28日</strong>完成$650亿Series H融资，投后估值<strong>$9650亿</strong>。6月1日提交保密S-1，IPO进程按计划推进。</li>
+<li><strong>Fable 5出口管制事件已解决</strong>：6月12日美国政府以国家安全为由对Fable 5和Mythos 5实施出口管制，迫使Anthropic全球关停两款模型。经过三周谈判，Anthropic于<strong>6月30日收到解禁令，7月1日全球恢复上线</strong>。Anthropic同步加强了安全性防护（新安全分类器阻止99%+越狱尝试），并承诺与政府扩展合作。Commerce Secretary Lutnick明确保留未来重新评估的权利。</li>
+<li><strong>对IPO影响</strong>：Futuresearch 7月1日更新预测——出口管制阴影消除后，IPO中位数定价窗口从12月提前至<strong>2026年11月</strong>，90天市值预期恢复至~$1.09T。SemiAnalysis 7月8日深度分析预计Anthropic Q3 2026利润超$10亿，基础情境下有望成为首个$6T公司。</li>
+<li><strong>来源级别</strong>：一级（Anthropic官方公告）+ 二级（SemiAnalysis / Futuresearch / Proactive Investors 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://www.anthropic.com/news/redeploying-fable-5">Anthropic · Redeploying Fable 5</a> · 2026-06-30；<a href="https://newsletter.semianalysis.com/p/anthropic-3q26-profit-over-1b-the">SemiAnalysis · Anthropic Q3 Profit & IPO Financials</a> · 2026-07-08；<a href="https://futuresearch.ai/claude-fable-ban-financials/">Futuresearch · Fable Ban Impact</a> · 2026-07-01</li>
 </ul>
 
 <h4>主题二：估值依据——18个月从$10亿到$470亿的增速曲线</h4>
@@ -196,12 +212,12 @@
 <p><strong>估值逻辑</strong>：$9650亿 / $470亿年化收入 ≈ <strong>20.5x P/S</strong>。Dario Amodei 在5月6日开发者大会上透露，公司原计划年增长10倍，实际Q1年化增长达<strong>80倍</strong>。PitchBook分析师 Harrison Rolfes 指出核心变量是<strong>毛利率</strong>——这将是S-1公开时市场定价的唯一关键："从未公开过的毛利率——它要么验证、要么摧毁私募市场三年来的叙事。" Futuresearch 的预测中位数：90天后市值为$1.09万亿（概率60%）。</p>
 <div class="src-block"><strong>来源级别</strong>：一级（Anthropic官方）+ 二级（PitchBook / Recul AI / The Software Frontier / Futuresearch / WSJ 交叉验证）</div>
 
-<h4>主题三：竞速OpenAI——先一步提交S-1，但反而先承受信息披露风险</h4>
+<h4>主题三：竞速OpenAI——先一步提交S-1，但信息披露风险仍在</h4>
 <ul>
-<li><strong>结论</strong>：Anthropic领先OpenAI提交S-1（6月1日 vs 6月8日）。Anthropic在估值（$9650亿 vs $8520亿）、ARR（$470亿 vs ~$240亿）、盈利能力（Q2盈利 vs 尚未）上暂时领先。但分析师指出：先提交S-1意味着Anthropic<strong>先承受所有信息披露风险</strong>——如果公开的毛利率数据低于预期，将首先冲击Anthropic而非OpenAI的定价。另有一个潜伏风险在美国联邦层面：Mythos 5在6月12日被美国政府以出口管制为由暂停服务，构成了IPO延迟的下行风险。</li>
-<li><strong>来源级别</strong>：二级（经PitchBook / The Software Frontier / Recul AI / Futuresearch 交叉验证）</li>
-<li><strong>来源</strong>：<a href="https://recul.ai/news/anthropic-s1-965-billion-trillion-not-in-filing/">Recul AI · The trillion that isn't in the filing</a> · 2026-06-02；<a href="https://www.thesoftwarefrontier.com/p/the-vertical-and-the-loop-valuation">The Software Frontier · The Vertical and the Loop</a> · 2026-06-10</li>
-<li><strong>交叉验证</strong>：PitchBook Q2 2026 Anthropic 报告；<a href="https://futuresearch.ai/anthropic-financial-forecast/">Futuresearch · IPO预测</a> · 2026-05-28</li>
+<li><strong>结论</strong>：Anthropic领先OpenAI提交S-1（6月1日 vs 6月8日）。Anthropic在估值（$9650亿 vs $8520亿）、ARR（$470亿 vs ~$240亿）、盈利能力（Q2盈利 vs 尚未）上暂时领先。SemiAnalysis 7月8日分析认为Anthropic的商业模式（Claude Code高毛利率）优于OpenAI。</li>
+<li>Fable 5出口管制事件虽已解决，但留下了一个先例风险：美国政府可以在任何时候重新评估并恢复管制。Commerce Secretary的解禁令明确保留了这一权利。S-1文件中将增加"出口管制残余风险"这一披露项。Futuresearch分析认为"事件已经发生，市场知道政府可以随时关停旗舰产品"，这一认知本身就会反映在定价中。</li>
+<li><strong>来源级别</strong>：二级（SemiAnalysis / Futuresearch / Ars Technica 交叉验证）</li>
+<li><strong>来源</strong>：<a href="https://www.proactiveinvestors.com/companies/news/1094781/anthropic-clears-export-hurdle-for-fable-5-easing-a-threat-to-its-ipo-story-1094781.html">Proactive Investors</a> · 2026-07-01；<a href="https://arstechnica.com/tech-policy/2026/07/after-spooking-trump-into-safety-testing-anthropic-ai-models-get-global-release/">Ars Technica</a> · 2026-07-01</li>
 </ul>
 <hr>
 
@@ -226,18 +242,19 @@
 <td>"Anthropic已经确定上市日期/已上市"</td>
 <td>社交媒体误传</td>
 <td>低</td>
-<td><strong>不实。</strong> 仅提交保密S-1，SEC审查通常30-90天，发行规模和定价均未确定。最快10月，但取决于市场条件</td>
-<td><a href="https://www.anthropic.com/news/confidential-draft-s1-sec">Anthropic · S-1公告</a> · 2026-06-01</td>
+<td><strong>不实。</strong> 仅提交保密S-1，SEC审查通常30-90天，发行规模和定价均未确定。Fable 5出口管制事件已于7月1日解决，最快11月。具体日期待定</td>
+<td><a href="https://www.anthropic.com/news/redeploying-fable-5">Anthropic · Redeploying Fable 5</a> · 2026-06-30</td>
 </tr>
 </table>
 <hr>
 
 <h3>案例亮点</h3>
 <ul>
-<li><strong>一级来源直接命中</strong>：用户的提问本身就是半信半疑的求证，最优解是直接找到Anthropic官方公告（两级官方来源：Series H + S-1提交），不需要绕圈子</li>
+<li><strong>一级来源直接命中</strong>：用户的提问本身就是半信半疑的求证，最优解是直接找到Anthropic官方公告（两级官方来源：Series H + S-1提交 + Fable 5解禁公告），不需要绕圈子</li>
+<li><strong>动态跟踪价值</strong>：从6月12日Fable 5被封到7月1日解禁，三周时间内事件完整闭环。展示了投研搜索Skill在持续跟踪动态事件中的价值</li>
 <li><strong>噪音池有实际价值</strong>："万亿"渲染和"市值腰斩"阴谋论是典型的两极化叙事。Skill 同时识别了向上取整和向下误读，给用户提供了$9650亿的精确锚定</li>
-<li><strong>估值可溯源</strong>：将$9650亿拆解为ARR×PS框架，引用PitchBook/Futuresearch对毛利率的量化预测，使结论有分析逻辑而不仅是转述数字</li>
-<li><strong>风险识别精准</strong>：捕捉到Mythos 5出口管制暂停这一非财务但可能影响IPO时间表的新风险</li>
+<li><strong>估值可溯源</strong>：将$9650亿拆解为ARR×PS框架，引用PitchBook/Futuresearch对毛利率的量化预测，SemiAnalysis深度财务分析提供了独立验证</li>
+<li><strong>风险识别精准</strong>：原始研究即识别了Mythos 5出口管制为IPO风险；该风险确实发生并已解除，但留下了"政府可随时重新管制"的残余风险</li>
 </ul>
   </div>
 
@@ -699,13 +716,16 @@
 <h3>第一部分：核心结论 ✅</h3>
 
 <h4>主题一：Claude Fable 5 越狱事件 → 美国政府强制关停 Mythos 模型（本月最大AI安全事件）</h4>
-<p><strong>事件时间线：</strong></p>
+<p><strong>事件时间线（更新至7月12日）：</strong></p>
 <ul>
 <li><strong>6月9日</strong>：Anthropic 发布 <strong>Claude Fable 5</strong>——Mythos级别的首个公开模型。此前Mythos系列因"网络安全滥用担忧"一直锁在受限层</li>
 <li><strong>6月11日</strong>：独立研究者 <strong>Pliny</strong> 宣布成功越狱 Fable 5，系统提示词被完整泄露</li>
-<li><strong>6月16日</strong>：<strong>Amazon Research</strong> 的研究触发联邦响应——确认 Mythos 级别模型（可能含 Fable 5 和内部模型）能在数小时内<strong>攻破NSA涉密系统</strong></li>
-<li><strong>6月16日起</strong>：美国政府援引<strong>出口管制法规（EAR）</strong>，强制Anthropic切断Mythos模型对海外用户的访问。Anthropic CTO澄清："这不是AI Act的禁令，这是出口管制"</li>
-<li><strong>至今</strong>：Anthropic否认Fable 5被实质性越狱的说法，称Pliny的利用需要"极其特殊的前置条件"。白宫要求Anthropic实现"完美越狱防御"——这在技术上被认为不可行</li>
+<li><strong>6月12日</strong>：美国政府援引出口管制法规（EAR），强制Anthropic切断Mythos模型对海外用户的访问</li>
+<li><strong>6月16日</strong>：<strong>Amazon Research</strong> 的研究触发联邦响应——确认Mythos级别模型能在数小时内<strong>攻破NSA涉密系统</strong></li>
+<li><strong>6月16日起</strong>：Anthropic全面关停Fable 5和Mythos 5，全球用户受影响</li>
+<li><strong>6月30日</strong>：Commerce Secretary Lutnick签署解禁令，确认Anthropic已加强安全防护</li>
+<li><strong>7月1日</strong>：<strong>Fable 5全球恢复上线</strong>，Mythos 5恢复部分美国组织访问。Futuresearch分析认为解除管制后IPO中位数窗口从12月提前至11月</li>
+<li><strong>至今</strong>：Fable 5新安全分类器阻止99%+越狱尝试，但政府保留随时重新管制权利。Anthropic承诺与政府建立持续合作机制</li>
 </ul>
 <div class="src-block">
 <strong>来源级别</strong>：二级（多家独立安全/科技媒体交叉验证）<br>
@@ -760,23 +780,23 @@
 <tr>
 <td>"Fable 5 因违反欧盟 AI Act 被禁"</td>
 <td>中文/国际媒体混淆</td>
-<td><strong>高</strong></td>
-<td><strong>不实。</strong> 封锁依据是<strong>美国出口管制法规（EAR）</strong>，不是 AI Act。两件事（出口管制与供应链指定）被混为一谈</td>
-<td><a href="https://www.indailyqld.com.au/news/in-depth/2026/06/22/why-the-us-government-shut-down-anthropics-most-powerful-ai-models">InDaily QLD</a> · 2026-06-22</td>
+<td>高</td>
+<td><strong>不实。</strong> 封锁依据是<strong>美国出口管制法规（EAR）</strong>，不是 AI Act。且禁令已于7月1日解除，Fable 5已全球恢复上线</td>
+<td><a href="https://www.anthropic.com/news/redeploying-fable-5">Anthropic · Redeploying Fable 5</a> · 2026-06-30</td>
 </tr>
 <tr>
 <td>"Mythos 模型在几分钟内攻破了 NSA"</td>
 <td>社交媒体戏剧化标题</td>
-<td><strong>中</strong></td>
+<td>中</td>
 <td><strong>夸大。</strong> 原始 Amazon 研究的测试条件、时间窗口、NSA 系统范围均未公开。RAND 前政策主管指出"无法为决策基准辩论——关键数据不可获得"</td>
 <td><a href="https://www.implicator.ai/the-white-house-is-asking-anthropic-for-the-impossible/">Implicator</a> · 2026-06-20</td>
 </tr>
 <tr>
 <td>"Anthropic 所有模型都被封杀了"</td>
 <td>社交媒体恐慌传播</td>
-<td><strong>低</strong></td>
-<td><strong>不实。</strong> 仅 Mythos 级别模型，不影响 Claude Opus 4.8、Sonnet 4.6 等常规产品线</td>
-<td>Anthropic CTO声明（经多家媒体引用）</td>
+<td>低</td>
+<td><strong>不实。</strong> 仅 Mythos 级别模型受影响，且已于7月1日恢复上线。Claude Opus 4.8、Sonnet 4.6 等常规产品线全程未受影响</td>
+<td>Anthropic CTO声明（经多家媒体引用）+ <a href="https://www.anthropic.com/news/redeploying-fable-5">Anthropic Redeploying Fable 5</a></td>
 </tr>
 </table>
 <hr>
@@ -826,8 +846,14 @@
 <tr>
 <td><strong>估值历史高位</strong></td>
 <td>🔴</td>
-<td>半导体板块 PE 处于 <strong>95% 分位</strong>；科创 50 滚动 PE 一度达 <strong>173 倍</strong>。中金判断当前估值接近 <strong>1997-98 年</strong>水平</td>
-<td><a href="https://www.cls.cn/detail/2367433">财联社 · 中金公司</a> · 2026-06</td>
+<td>半导体板块 PE 处于 <strong>95% 分位</strong>；科创 50 滚动 PE 一度达 <strong>173 倍</strong>。中金判断当前估值接近 <strong>1997-98 年</strong>水平。但UBS反驳半导体远期PE仅26x远非2000年150x</td>
+<td><a href="https://www.cls.cn/detail/2367433">财联社 · 中金公司</a> · 2026-06；<a href="https://www.ubs.com/global/en/wealthmanagement/insights/marketnews/article.3534348.html">UBS · Capex Taper Tantrum</a> · 2026-07-08</td>
+</tr>
+<tr>
+<td><strong>Capex Taper Tantrum</strong></td>
+<td>🟡 新</td>
+<td>UBS 7月新提出——Hyperscaler运营现金流将在2026Q3被资本开支反超；后续投资需依靠债务/股权融资；夏季低流动性期可能加剧波动</td>
+<td><a href="https://www.ubs.com/global/en/wealthmanagement/insights/marketnews/article.3534348.html">UBS · Capex Taper Tantrum</a> · 2026-07-08</td>
 </tr>
 <tr>
 <td><strong>交易拥挤</strong></td>
@@ -882,6 +908,7 @@
 
 <h4>主题四：当前阶段判断——A 股 AI 处于"1997-98"而非"2000"</h4>
 <blockquote>中金公司 6 月报告：二级市场估值接近 1997-1998 年水平。标普 500 动态 PE 一度突破 23 倍接近 1998 年底；纳斯达克动态 PE 反弹至 29 倍，接近 1997-1998 年水平。<strong>1997-98 年 = 互联网方向确定但路径颠簸。2000 年 = 泡沫顶点。</strong>当前 AI 周期更接近前者。华泰首席建议：在乐观中保持均衡——抓住 AI 资本开支周期的新需求增量，同时警惕流动性集中度。</blockquote>
+<p><strong>7月更新补充</strong>：UBS（7月8日）提出"capex taper tantrum"风险——超大规模企业运营现金流将在<strong>2026Q3被资本开支反超</strong>，后续投资需依赖债务/股权融资。同时看多AI整体：半导体远期PE仅~26x（远非2000年150x），预计AI领域未来12个月仍有双位数回报。Edmond de Rothschild（7月6日）将周期定性为"中间扩张阶段"而非泡沫或反转，认为Token需求将在2026H2超过装机处理能力——这是行业货币化的真正转折点。Morgan Stanley（7月6日）预测资金将从芯片股轮动至超大规模云厂商。</p>
 
 <h4>主题五：增量数据——全球机构的最新 AI 资本开支预期</h4>
 <table>
@@ -891,6 +918,9 @@
 <tr><td><strong>Goldman Sachs</strong></td><td>超大规模企业 2030 年前 AI 与数据中心总支出 ~$5.3万亿（$7.6万亿）</td><td>2026-06</td></tr>
 <tr><td><strong>Morgan Stanley</strong></td><td>AI 相关债务截至 5 月 31 日接近 $2,360亿，是去年同期的 4 倍</td><td>2026-06</td></tr>
 <tr><td><strong>KPMG</strong></td><td>全球半导体市场 2026 年达 $1万亿；行业信心指数 63（历史第三高）；半导体收入预计 2029 年达 $4,385亿（CAGR 25.9%）</td><td>2026-06</td></tr>
+<tr><td><strong>SemiAnalysis</strong></td><td>2024-2029年AI基础设施累计支出 ~$11.1万亿；年投资2028年达$2万亿+；AI相关债务2029年达~$7.1万亿（仅次于美国房贷市场）</td><td>2026-07-08</td></tr>
+<tr><td><strong>UBS（7月更新）</strong></td><td>维持$8,200亿(2026)/$9,900亿(2027)预测；但新增"capex taper tantrum"风险警示——Hyperscaler OCF将在3Q26被capex反超；建议半导体内选择性布局</td><td>2026-07-08</td></tr>
+<tr><td><strong>Morgan Stanley（7月更新）</strong></td><td>预计资金从芯片股轮动至超大规模云厂商；半导体指数两周跌11%后反弹，扩张正在分散</td><td>2026-07-06</td></tr>
 </table>
 <div class="src-block"><strong>来源</strong>：<a href="https://investinglive.com/stock-market-update/ai-fiscal-spending-and-credit-growth-to-drive-markets-higher-ubs-says-20260623/">UBS 投资展望</a> · 2026-06-23；<a href="https://am.jpmorgan.com/pt/en/asset-management/institutional/insights/market-insights/investment-outlook/technology-and-ai/">J.P. Morgan AM</a> · 2026-06-15；<a href="https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/global-semiconductor-industry-outlook-2026.pdf">KPMG 全球半导体展望</a> · 2026</div>
 
